@@ -1,0 +1,106 @@
+{
+  "id": "./",
+  "name": "Al Hikmah App | Women Of Deen — Al Qanitat",
+  "short_name": "Al Hikmah",
+  "description": "A serene, offline-first, 100% privacy-first Islamic spiritual, learning, and mental-healing companion for Muslim sisters and families.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "lang": "en",
+  "dir": "auto",
+  "theme_color": "#F8DCE4",
+  "background_color": "#FAF6F0",
+  "categories": ["lifestyle", "books", "education", "health"],
+  "icons": [
+    {
+      "src": "./pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./screenshot-narrow.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Al Hikmah Home, Daily Ayah and Spiritual Companion"
+    },
+    {
+      "src": "./screenshot-wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Al Hikmah Explore Hub on Tablet and Desktop"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Adhkar & Tasbih",
+      "short_name": "Adhkar",
+      "description": "Open morning & evening Adhkar and Tasbih counter",
+      "url": "./#adhkar",
+      "icons": [{ "src": "./pwa-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Qalb Journal",
+      "short_name": "Journal",
+      "description": "Open gratitude journal and daily habit tracker",
+      "url": "./#journal",
+      "icons": [{ "src": "./pwa-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Mental Healing",
+      "short_name": "Healing",
+      "description": "Open breathing orb, Ruqyah duas and calm guides",
+      "url": "./#explore/healing",
+      "icons": [{ "src": "./pwa-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Explore Library",
+      "short_name": "Explore",
+      "description": "Browse 12 Islamic guides, games and wallpapers",
+      "url": "./#explore",
+      "icons": [{ "src": "./pwa-192x192.png", "sizes": "192x192" }]
+    }
+  ],
+  "share_target": {
+    "action": "./#journal",
+    "method": "GET",
+    "params": {
+      "title": "share_title",
+      "text": "share_text",
+      "url": "share_url"
+    }
+  },
+  "file_handlers": [
+    {
+      "action": "./#journal",
+      "accept": {
+        "text/plain": [".txt"],
+        "text/markdown": [".md"]
+      }
+    }
+  ],
+  "protocol_handlers": [
+    {
+      "protocol": "web+alhikmah",
+      "url": "./#%s"
+    }
+  ]
+}

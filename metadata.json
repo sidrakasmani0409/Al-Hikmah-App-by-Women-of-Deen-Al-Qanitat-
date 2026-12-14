@@ -1,0 +1,6 @@
+{
+  "name": "Al Hikmah App | Women Of Deen — Al Qanitat",
+  "description": "A serene, offline-first, 100% privacy-first Islamic spiritual, learning, and mental-healing companion for Muslim sisters and families.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
